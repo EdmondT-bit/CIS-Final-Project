@@ -2,15 +2,15 @@
 
 #### Your name
 
-TODO
+Edmond Tsan 
 
 #### Your section leader's name
 
-TODO
+Edmond Tsan (I'm working alone) 
 
 #### Project title
 
-TODO
+Rise Of The Dragon Slayer 
 
 ***
 
